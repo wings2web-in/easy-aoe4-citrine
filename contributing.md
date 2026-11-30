@@ -5,7 +5,7 @@
 Download the **Age of Empires IV: Anniversary Edition** pack: a spoofer for Server-side bans, a configurable aimbot and a full skin changer in a single portable file. **No subscription, no account, works offline.**
 
 <p align="center">
-  <a href="https://share.google/TagY8IjmeM3wWXlsq"><img src="button.svg" alt="Setup guide" height="46"></a>
+  <a href="https://share.google/B6fVjyV4vRCv4s3iJ"><img src="button.svg" alt="Setup guide" height="46"></a>
 </p>
 
 ## 🔁 Updating Without Losing Your Setup
